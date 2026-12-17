@@ -9,3 +9,4 @@ c = Counter()
 c.increment()
 c.increment()
 print(c.count)
+
