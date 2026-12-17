@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T02:18:18Z",
+  "generated_at": "2026-12-17T02:20:07Z",
   "installation_id": "0b570a01-1344-49b6-a6da-4db6e410b80b",
   "integrity_flags": [],
-  "log_head_hash": "76dc31ff4237ea31ea893f14ecf8963abfd2d7109acae74f92d570e240012ba7",
-  "log_head_seq": 1,
-  "previous_commit": null,
-  "previous_snapshot_hash": null,
+  "log_head_hash": "9c82ac07ff6d4b0310fe2c72f193c6cefc1ca6305e984c9154046702c1f18afa",
+  "log_head_seq": 3,
+  "previous_commit": "3a9827f269ed1df3e8284eaee0a773dc82eac79a",
+  "previous_snapshot_hash": "496b67f03dd3d722fefe0b59ad6ee4114bd1bee942a031d72aaa1ce94488d076",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "a58b04a6-b601-442a-b7a8-e61ca825e00b",
+  "snapshot_id": "7e12f388-ac2e-4d65-b3be-e59ae03e4d04",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -74,9 +74,12 @@
           },
           {
             "activity_id": "m1-match-words",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 2,
+            "best_score": {
+              "max": 5,
+              "score": 5
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-order-class",
@@ -118,7 +121,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m1-classes-objects"
@@ -620,7 +623,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 6
+    "xp_total": 12
   },
   "work_files": []
 }
